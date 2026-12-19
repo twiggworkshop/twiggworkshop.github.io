@@ -141,6 +141,7 @@ p{margin:0 0 1em}
 .site-footer p{margin:.25rem 0}
 .site-footer nav a{display:inline-block;padding:.6rem .5rem;min-height:44px}
 .site-footer .sep{color:var(--muted)}
+.site-footer .footer-location{color:var(--muted);font-size:.9375rem;margin:.5rem 0 .25rem}
 
 .thanks{min-height:50vh;display:flex;align-items:center;text-align:center}
 .thanks .wrap{max-width:640px}
